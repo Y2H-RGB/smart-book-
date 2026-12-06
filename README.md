@@ -12,4 +12,8 @@
 1. 安装依赖：`pip install -r requirements.txt`
 2. 配置环境变量：复制 `.env.example` 为 `.env` 并填入你的 API Key
 3. 启动后端：`uvicorn main:app --reload`
-4. 浏览器访问：`http://localhost:8000/static/index.html`
+4. 浏览器访问：`http://localhost:8000/static/index.html`## 界面展示
+### 登录页
+![登录页](./images/login.png)
+### 问答界面
+![问答界面](./images/chat.png)
