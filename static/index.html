@@ -1,0 +1,66 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>智能图书问答助手</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+
+<body>
+
+<!-- ================= 聊天主界面 ================= -->
+<div class="chat-container">
+    <div class="header">🤖 智能图书问答助手</div>
+    <div class="chat-box" id="chat-box">
+        <!-- 初始提示，登录后会被覆盖 -->
+        <div class="message bot">请先登录。</div>
+    </div>
+    <div class="input-area">
+        <input type="text" id="user-input" placeholder="例如：有没有Python书？" onkeypress="handleKeyPress(event)">
+        <button onclick="sendMessage()">发送</button>
+    </div>
+</div>
+
+<!-- ================= 登录遮罩层 ================= -->
+<div id="auth-mask">
+  <div class="auth-panel">
+    <div id="auth-box">
+      <h2 id="auth-title">登录系统</h2>
+
+      <div class="auth-field">
+        <label for="username">用户名</label>
+        <div class="auth-input-wrap">
+          <input id="username" type="text" placeholder="请输入用户名" />
+          <span class="auth-icon">👤</span>
+        </div>
+      </div>
+
+      <div class="auth-field">
+        <label for="password">密码</label>
+        <div class="auth-input-wrap">
+          <input id="password" type="password" placeholder="请输入密码" />
+          <span class="auth-icon">🔒</span>
+        </div>
+      </div>
+
+      <button id="auth-btn" onclick="handleAuth()">登 录</button>
+
+      <p class="auth-switch">
+        没有账号？<span id="toggle-text" onclick="toggleAuth()">去注册</span>
+      </p >
+    </div>
+  </div>
+</div>
+<script src="./js/auth.js"></script>
+    <script src="./js/chat.js"></script>
+</body>
+</body>
+</html>
+
+
+
+
+
